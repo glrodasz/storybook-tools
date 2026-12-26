@@ -35,7 +35,7 @@
     "lint-staged": "^15.3.0",
     "multi-semantic-release": "^3.0.2",
     "prettier": "^3.4.2",
-    "turbo": "^2.3.3",
+    "turbo": "^2.9.14",
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.18.2",
     "vitest": "^2.1.8"
